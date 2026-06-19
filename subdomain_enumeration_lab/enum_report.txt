@@ -1,0 +1,24 @@
+==================================================
+SUBDOMAIN ENUMERATION REPORT
+==================================================
+
+Target Domain: google.com
+Scan Date: 2026-06-20 03:13:14.284228
+
+Discovered Subdomains:
+------------------------------
+1. www.google.com (142.251.156.119)
+2. mail.google.com (192.178.173.83)
+3. api.google.com (192.178.174.105)
+4. admin.google.com (142.250.143.113)
+5. vpn.google.com (64.9.224.69)
+6. blog.google.com (142.250.146.191)
+7. shop.google.com (192.178.211.92)
+8. docs.google.com (192.178.173.102)
+9. support.google.com (142.250.134.139)
+10. accounts.google.com (192.178.211.84)
+
+Total Found: 10
+Recon Rating: HIGH
+
+==================================================
